@@ -922,10 +922,10 @@
     {
       "id": "deepseek-v4-flash-0731-fast",
       "name": "DeepSeek V4 Flash 0731 Fast",
-      "cost_per_1m_in": 0.28,
-      "cost_per_1m_out": 0.56,
+      "cost_per_1m_in": 0.2,
+      "cost_per_1m_out": 0.25,
       "cost_per_1m_in_cached": 0,
-      "cost_per_1m_out_cached": 0.07,
+      "cost_per_1m_out_cached": 0.05,
       "context_window": 1000000,
       "default_max_tokens": 384000,
       "can_reason": true,
